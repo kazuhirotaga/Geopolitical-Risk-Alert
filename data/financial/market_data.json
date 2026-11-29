@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:29:41.799431",
+  "generated_at": "2026-11-29T23:48:48.173338",
   "indices": [
     {
       "symbol": "^N225",
@@ -64,50 +64,50 @@
     {
       "symbol": "USDJPY=X",
       "label": "ドル円相場",
-      "current_price": 159.51499938964844,
-      "price_formatted": "159.51",
-      "change": 0.2339935302734375,
-      "change_formatted": "+0.23",
-      "change_percent": 0.14690611037453155,
+      "current_price": 159.52499389648438,
+      "price_formatted": "159.52",
+      "change": 0.243988037109375,
+      "change_formatted": "+0.24",
+      "change_percent": 0.15318087413686074,
       "change_percent_formatted": "+0.15%",
       "trend": "up",
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     {
       "symbol": "BTC-USD",
       "label": "ビットコイン (USD)",
-      "current_price": 59798.828125,
-      "price_formatted": "59,799",
-      "change": 477.40625,
-      "change_formatted": "+477",
-      "change_percent": 0.8047788385888214,
-      "change_percent_formatted": "+0.80%",
+      "current_price": 59857.3984375,
+      "price_formatted": "59,857",
+      "change": 535.9765625,
+      "change_formatted": "+536",
+      "change_percent": 0.9035126697222309,
+      "change_percent_formatted": "+0.90%",
       "trend": "up",
       "date": "2026-11-29"
     },
     {
       "symbol": "GC=F",
       "label": "金 (先物)",
-      "current_price": 3668.5,
-      "price_formatted": "3,668.50",
-      "change": 132.699951171875,
-      "change_formatted": "+132.70",
-      "change_percent": 3.7530388975433135,
-      "change_percent_formatted": "+3.75%",
+      "current_price": 3722.800048828125,
+      "price_formatted": "3,722.80",
+      "change": 83.199951171875,
+      "change_formatted": "+83.20",
+      "change_percent": 2.2859640877977854,
+      "change_percent_formatted": "+2.29%",
       "trend": "up",
-      "date": "2026-11-27"
+      "date": "2026-11-29"
     },
     {
       "symbol": "CL=F",
       "label": "原油 (WTI先物)",
-      "current_price": 83.08000183105469,
-      "price_formatted": "83.08",
-      "change": -0.5999984741210938,
-      "change_formatted": "-0.60",
-      "change_percent": -0.717015382329035,
-      "change_percent_formatted": "-0.72%",
-      "trend": "down",
-      "date": "2026-11-27"
+      "current_price": 83.2699966430664,
+      "price_formatted": "83.27",
+      "change": 0.18999481201171875,
+      "change_formatted": "+0.19",
+      "change_percent": 0.22868898390021472,
+      "change_percent_formatted": "+0.23%",
+      "trend": "up",
+      "date": "2026-11-29"
     }
   ]
 }
