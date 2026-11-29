@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:28:07.793310",
+  "generated_at": "2026-11-29T06:23:56.131608",
   "indices": [
     {
       "symbol": "^N225",
@@ -76,24 +76,24 @@
     {
       "symbol": "BTC-USD",
       "label": "ビットコイン (USD)",
-      "current_price": 59337.12890625,
-      "price_formatted": "59,337",
-      "change": -529.2421875,
-      "change_formatted": "-529",
-      "change_percent": -0.8840391990207879,
-      "change_percent_formatted": "-0.88%",
+      "current_price": 59434.421875,
+      "price_formatted": "59,434",
+      "change": -431.94921875,
+      "change_formatted": "-432",
+      "change_percent": -0.7215223018505211,
+      "change_percent_formatted": "-0.72%",
       "trend": "down",
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     {
       "symbol": "GC=F",
       "label": "金 (先物)",
-      "current_price": 3639.60009765625,
-      "price_formatted": "3,639.60",
-      "change": 103.800048828125,
-      "change_formatted": "+103.80",
-      "change_percent": 2.9356877480254457,
-      "change_percent_formatted": "+2.94%",
+      "current_price": 3668.5,
+      "price_formatted": "3,668.50",
+      "change": 132.699951171875,
+      "change_formatted": "+132.70",
+      "change_percent": 3.7530388975433135,
+      "change_percent_formatted": "+3.75%",
       "trend": "up",
       "date": "2026-11-27"
     },
