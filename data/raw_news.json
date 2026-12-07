@@ -1,94 +1,251 @@
 [
   {
-    "id": "e4c4f05f0d3e",
-    "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-    "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T00:45:21+00:00",
-    "source_name": "BBC - World",
-    "source_type": "media",
-    "language": "en",
-    "regions": [
-      "global"
-    ]
-  },
-  {
-    "id": "af100f28229a",
-    "title": "US military launches another boat strike in Caribbean Sea, killing two",
-    "summary": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
-    "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-    "published": "2026-12-07T00:40:11+00:00",
+    "id": "a6c745d0f1d4",
+    "title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
+    "summary": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan.",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
+    "published": "2026-12-07T12:33:25+00:00",
     "source_name": "Al Jazeera",
     "source_type": "media",
     "language": "en",
     "regions": [
-      "global"
+      "south_asia"
     ]
   },
   {
-    "id": "64895fcbcabf",
-    "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-    "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.",
-    "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T00:05:38+00:00",
-    "source_name": "BBC - World",
-    "source_type": "media",
-    "language": "en",
-    "regions": [
-      "global"
-    ]
-  },
-  {
-    "id": "ecda1c44ac2d",
-    "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-    "summary": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-    "published": "2026-12-07T00:00:00+00:00",
-    "source_name": "Al Jazeera",
-    "source_type": "media",
-    "language": "en",
-    "regions": [
-      "middle_east"
-    ]
-  },
-  {
-    "id": "021e2c63a6f0",
-    "title": "Qatar PM says Middle East security must come from within the region",
-    "summary": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
-    "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-    "published": "2026-12-06T22:19:56+00:00",
+    "id": "3ad857e112d9",
+    "title": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
+    "summary": "The Yashar party has denied accusations that its leader would oppose a continuation of the war against Iran.",
+    "url": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss",
+    "published": "2026-12-07T12:15:33+00:00",
     "source_name": "Al Jazeera",
     "source_type": "media",
     "language": "en",
     "regions": [
       "middle_east",
+      "north_america"
+    ]
+  },
+  {
+    "id": "9e5fd62c38a6",
+    "title": "Humanitarians seek $37 billion for aid operations in 2027",
+    "summary": "The United Nations and partners launched a $37 billion appeal on Monday to deliver humanitarian assistance to 148 million people across 41 countries next year as conflicts, disasters and disease outbreaks continue to drive up needs.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+    "published": "2026-12-07T12:00:00+00:00",
+    "source_name": "国連ニュース",
+    "source_type": "international_org",
+    "language": "en",
+    "regions": [
+      "global"
+    ]
+  },
+  {
+    "id": "e1ee91c40b2a",
+    "title": "North Korea turns to crowdfunding to finance warship construction",
+    "summary": "State TV shows citizens donating electronically to build warships as Pyongyang accelerates naval expansion.",
+    "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss",
+    "published": "2026-12-07T11:53:24+00:00",
+    "source_name": "Al Jazeera",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "east_asia"
+    ]
+  },
+  {
+    "id": "64729480a6a9",
+    "title": "Does the US have an exit strategy for the Iran war?",
+    "summary": "Despite hectic diplomacy from mediators, no breakthrough appears in sight. So what does Trump do next?",
+    "url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss",
+    "published": "2026-12-07T11:29:04+00:00",
+    "source_name": "Al Jazeera",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "middle_east"
+    ]
+  },
+  {
+    "id": "6fcb643e9bad",
+    "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
+    "summary": "A report from SIPRI suggests Europe is becoming more weapons-autonomous, but not necessarily more capable militarily.",
+    "url": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
+    "published": "2026-12-07T11:02:46+00:00",
+    "source_name": "Al Jazeera",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "e4c4f05f0d3e",
+    "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-07T10:49:32+00:00",
+    "source_name": "BBC - World",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "global"
+    ]
+  },
+  {
+    "id": "19bae938545f",
+    "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+    "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+    "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-07T10:47:52+00:00",
+    "source_name": "BBC - World",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "global"
+    ]
+  },
+  {
+    "id": "7841cb61e31a",
+    "title": "Israeli air strike in Gaza kills at least two Palestinians",
+    "summary": "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement.",
+    "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+    "published": "2026-12-07T10:02:39+00:00",
+    "source_name": "Al Jazeera",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "middle_east"
+    ]
+  },
+  {
+    "id": "55279edafa45",
+    "title": "FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo",
+    "summary": "FIFA presidential candidate Philippe Diallo vows to restore trust and transparency as he challenges Gianni Infantino.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss",
+    "published": "2026-12-07T09:20:22+00:00",
+    "source_name": "Al Jazeera",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "global"
+    ]
+  },
+  {
+    "id": "87de02820caa",
+    "title": "Warning ticket prices will rise if more budget airlines collapse",
+    "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.",
+    "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-07T09:09:20+00:00",
+    "source_name": "BBC - World",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "global"
+    ]
+  },
+  {
+    "id": "630e205b359a",
+    "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
+    "summary": "Human Rights Watch Emirates in RSF crimes in Sudan war; Abu Dhabi has long denied involvement in the conflict.",
+    "url": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss",
+    "published": "2026-12-07T08:53:59+00:00",
+    "source_name": "Al Jazeera",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "africa",
+      "south_america"
+    ]
+  },
+  {
+    "id": "ccfbd5cce0ca",
+    "title": "South Africa's ports face fresh disruption after cyber threat",
+    "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+    "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-07T08:37:10+00:00",
+    "source_name": "BBC - World",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
       "africa"
     ]
   },
   {
-    "id": "011ee050637e",
-    "title": "Eisenkot announces new government in Israel",
-    "summary": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
-    "published": "2026-12-06T21:05:56+00:00",
+    "id": "ed3ae3c39b1d",
+    "title": "US military attacks LPG tanker in Gulf of Oman",
+    "summary": "The US says it ‘disabled’ a ship in the Gulf of Oman.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
+    "published": "2026-12-07T08:07:35+00:00",
     "source_name": "Al Jazeera",
     "source_type": "media",
     "language": "en",
     "regions": [
-      "middle_east"
+      "global"
     ]
   },
   {
-    "id": "47dd854ea95b",
-    "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-    "summary": "Eisenkot invites Netanyahu's Likud party to join his proposed coalition ahead of a Knesset confidence vote.",
-    "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-    "published": "2026-12-06T19:28:45+00:00",
+    "id": "bc5e600d9c3e",
+    "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+    "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+    "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-07T07:11:13+00:00",
+    "source_name": "BBC - World",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "7981824ce56a",
+    "title": "Nipah virus alert issued in southern India amid new infections",
+    "summary": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.",
+    "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
+    "published": "2026-12-07T07:06:04+00:00",
     "source_name": "Al Jazeera",
     "source_type": "media",
     "language": "en",
     "regions": [
-      "middle_east"
+      "south_asia"
+    ]
+  },
+  {
+    "id": "4afb59a2d994",
+    "title": "Malaysia sends migrants back to war-torn Myanmar",
+    "summary": "Malaysia has begun a second round of repatriations to war-torn Myanmar.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+    "published": "2026-12-07T06:18:48+00:00",
+    "source_name": "Al Jazeera",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "southeast_asia"
+    ]
+  },
+  {
+    "id": "d9edd4c6972b",
+    "title": "US admits F-16 shot down by ‘friendly fire’",
+    "summary": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
+    "published": "2026-12-07T06:14:58+00:00",
+    "source_name": "Al Jazeera",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "global"
+    ]
+  },
+  {
+    "id": "f0d0aced6dbb",
+    "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+    "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+    "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-07T01:20:04+00:00",
+    "source_name": "BBC - World",
+    "source_type": "media",
+    "language": "en",
+    "regions": [
+      "global"
     ]
   },
   {
@@ -105,28 +262,17 @@
     ]
   },
   {
-    "id": "d67eec76a478",
-    "title": "Hamas military chief killed in overnight Gaza strike",
-    "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-06T12:17:02+00:00",
-    "source_name": "BBC - World",
-    "source_type": "media",
+    "id": "b92c32d82cd1",
+    "title": "When harmony crosses borders",
+    "summary": "In a dimly lit recording studio in Delhi, India, Grammy winner Ricky Kej, Saudi star Aseel Omran and refugee youth from Afghanistan and Myanmar came together to celebrate hope, solidarity, shared humanity and a song.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168942",
+    "published": "2026-12-06T12:00:00+00:00",
+    "source_name": "国連ニュース",
+    "source_type": "international_org",
     "language": "en",
     "regions": [
-      "middle_east"
-    ]
-  },
-  {
-    "id": "b8d8a4ef2334",
-    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-    "summary": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet.",
-    "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-06T12:09:25+00:00",
-    "source_name": "BBC - World",
-    "source_type": "media",
-    "language": "en",
-    "regions": [
+      "southeast_asia",
+      "south_asia",
       "middle_east"
     ]
   },
@@ -141,32 +287,6 @@
     "language": "en",
     "regions": [
       "global"
-    ]
-  },
-  {
-    "id": "dd5732dbee79",
-    "title": "US military executes Fort Hood attacker by firing squad",
-    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-    "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-05T21:48:29+00:00",
-    "source_name": "BBC - World",
-    "source_type": "media",
-    "language": "en",
-    "regions": [
-      "global"
-    ]
-  },
-  {
-    "id": "155e115a5bed",
-    "title": "Hezbollah says it is launching political campaign to defend its existence",
-    "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-    "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-05T18:55:01+00:00",
-    "source_name": "BBC - World",
-    "source_type": "media",
-    "language": "en",
-    "regions": [
-      "middle_east"
     ]
   },
   {
@@ -191,32 +311,6 @@
     "published": "2026-12-05T12:00:00+00:00",
     "source_name": "国連ニュース",
     "source_type": "international_org",
-    "language": "en",
-    "regions": [
-      "global"
-    ]
-  },
-  {
-    "id": "6583b81904c3",
-    "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-    "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
-    "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-05T08:54:40+00:00",
-    "source_name": "BBC - World",
-    "source_type": "media",
-    "language": "en",
-    "regions": [
-      "global"
-    ]
-  },
-  {
-    "id": "129ca0328e14",
-    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-    "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-    "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-05T03:48:08+00:00",
-    "source_name": "BBC - World",
-    "source_type": "media",
     "language": "en",
     "regions": [
       "global"
@@ -365,47 +459,6 @@
     "language": "en",
     "regions": [
       "middle_east"
-    ]
-  },
-  {
-    "id": "434c7f7a1c9f",
-    "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
-    "summary": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court earlier this month that Myanmar had committed genocide.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
-    "published": "2026-11-30T12:00:00+00:00",
-    "source_name": "国連ニュース",
-    "source_type": "international_org",
-    "language": "en",
-    "regions": [
-      "southeast_asia",
-      "south_asia",
-      "africa"
-    ]
-  },
-  {
-    "id": "3b2b5213b3b6",
-    "title": "Access is key to ending AIDS, UN warns, in call to action",
-    "summary": "45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as World AIDS Day is marked on 1 December.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168904",
-    "published": "2026-11-30T12:00:00+00:00",
-    "source_name": "国連ニュース",
-    "source_type": "international_org",
-    "language": "en",
-    "regions": [
-      "europe"
-    ]
-  },
-  {
-    "id": "03708b52bd70",
-    "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
-    "summary": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
-    "published": "2026-11-30T12:00:00+00:00",
-    "source_name": "国連ニュース",
-    "source_type": "international_org",
-    "language": "en",
-    "regions": [
-      "global"
     ]
   }
 ]
