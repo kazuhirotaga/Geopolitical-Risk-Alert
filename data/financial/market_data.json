@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-13T21:04:22.541064",
+  "generated_at": "2026-12-14T13:08:51.865549",
   "indices": [
     {
       "symbol": "^N225",
       "label": "日経平均株価",
-      "current_price": 57564.609375,
-      "price_formatted": "57,564.61",
-      "change": -2249.4296875,
-      "change_formatted": "-2,249.43",
-      "change_percent": -3.760705216963461,
-      "change_percent_formatted": "-3.76%",
-      "trend": "down",
-      "date": "2026-12-11"
+      "current_price": 58683.55859375,
+      "price_formatted": "58,683.56",
+      "change": 1118.94921875,
+      "change_formatted": "+1,118.95",
+      "change_percent": 1.9438144910542094,
+      "change_percent_formatted": "+1.94%",
+      "trend": "up",
+      "date": "2026-12-14"
     },
     {
       "symbol": "^DJI",
@@ -40,14 +40,14 @@
     {
       "symbol": "^VIX",
       "label": "VIX指数 (恐怖指数)",
-      "current_price": 23.25,
-      "price_formatted": "23.25",
-      "change": -2.979999542236328,
-      "change_formatted": "-2.98",
-      "change_percent": -11.361035433637138,
-      "change_percent_formatted": "-11.36%",
-      "trend": "down",
-      "date": "2026-12-11"
+      "current_price": 23.579999923706055,
+      "price_formatted": "23.58",
+      "change": 0.3299999237060547,
+      "change_formatted": "+0.33",
+      "change_percent": 1.4193545105636762,
+      "change_percent_formatted": "+1.42%",
+      "trend": "up",
+      "date": "2026-12-14"
     },
     {
       "symbol": "^TNX",
@@ -64,50 +64,50 @@
     {
       "symbol": "USDJPY=X",
       "label": "ドル円相場",
-      "current_price": 161.55999755859375,
-      "price_formatted": "161.56",
-      "change": 0.46600341796875,
-      "change_formatted": "+0.47",
-      "change_percent": 0.2892742342473414,
-      "change_percent_formatted": "+0.29%",
+      "current_price": 161.86000061035156,
+      "price_formatted": "161.86",
+      "change": 0.3000030517578125,
+      "change_formatted": "+0.30",
+      "change_percent": 0.1856914188482882,
+      "change_percent_formatted": "+0.19%",
       "trend": "up",
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     {
       "symbol": "BTC-USD",
       "label": "ビットコイン (USD)",
-      "current_price": 47929.55859375,
-      "price_formatted": "47,930",
-      "change": 327.49609375,
-      "change_formatted": "+327",
-      "change_percent": 0.6879871933070127,
-      "change_percent_formatted": "+0.69%",
-      "trend": "up",
-      "date": "2026-12-13"
+      "current_price": 46751.8515625,
+      "price_formatted": "46,752",
+      "change": -833.921875,
+      "change_formatted": "-834",
+      "change_percent": -1.7524604829535613,
+      "change_percent_formatted": "-1.75%",
+      "trend": "down",
+      "date": "2026-12-14"
     },
     {
       "symbol": "GC=F",
       "label": "金 (先物)",
-      "current_price": 3743.699951171875,
-      "price_formatted": "3,743.70",
-      "change": -2.10009765625,
-      "change_formatted": "-2.10",
-      "change_percent": -0.05606539668093113,
-      "change_percent_formatted": "-0.06%",
+      "current_price": 3734.10009765625,
+      "price_formatted": "3,734.10",
+      "change": -9.599853515625,
+      "change_formatted": "-9.60",
+      "change_percent": -0.2564268942712676,
+      "change_percent_formatted": "-0.26%",
       "trend": "down",
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     {
       "symbol": "CL=F",
       "label": "原油 (WTI先物)",
-      "current_price": 77.19999694824219,
-      "price_formatted": "77.20",
-      "change": -4.7100067138671875,
-      "change_formatted": "-4.71",
-      "change_percent": -5.750221588679995,
-      "change_percent_formatted": "-5.75%",
-      "trend": "down",
-      "date": "2026-12-11"
+      "current_price": 77.68000030517578,
+      "price_formatted": "77.68",
+      "change": 0.48000335693359375,
+      "change_formatted": "+0.48",
+      "change_percent": 0.6217660309694135,
+      "change_percent_formatted": "+0.62%",
+      "trend": "up",
+      "date": "2026-12-14"
     }
   ]
 }
