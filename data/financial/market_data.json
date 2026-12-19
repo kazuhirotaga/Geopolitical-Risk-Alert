@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:28:55.532960",
+  "generated_at": "2026-12-19T11:40:54.440524",
   "indices": [
     {
       "symbol": "^N225",
@@ -16,11 +16,11 @@
     {
       "symbol": "^DJI",
       "label": "NYダウ",
-      "current_price": 49574.6015625,
-      "price_formatted": "49,574.60",
-      "change": 600.8125,
-      "change_formatted": "+600.81",
-      "change_percent": 1.2268041977173694,
+      "current_price": 49574.62890625,
+      "price_formatted": "49,574.63",
+      "change": 600.83984375,
+      "change_formatted": "+600.84",
+      "change_percent": 1.2268600311550582,
       "change_percent_formatted": "+1.23%",
       "trend": "up",
       "date": "2026-12-18"
@@ -76,36 +76,36 @@
     {
       "symbol": "BTC-USD",
       "label": "ビットコイン (USD)",
-      "current_price": 46934.078125,
-      "price_formatted": "46,934",
-      "change": 2161.54296875,
-      "change_formatted": "+2,162",
-      "change_percent": 4.82783242272637,
-      "change_percent_formatted": "+4.83%",
+      "current_price": 47216.6796875,
+      "price_formatted": "47,217",
+      "change": 1513.8515625,
+      "change_formatted": "+1,514",
+      "change_percent": 3.312380490676692,
+      "change_percent_formatted": "+3.31%",
       "trend": "up",
       "date": "2026-12-19"
     },
     {
       "symbol": "GC=F",
       "label": "金 (先物)",
-      "current_price": 3675.10009765625,
-      "price_formatted": "3,675.10",
-      "change": -59.5,
-      "change_formatted": "-59.50",
-      "change_percent": -1.5932094051339218,
-      "change_percent_formatted": "-1.59%",
+      "current_price": 3677.89990234375,
+      "price_formatted": "3,677.90",
+      "change": -56.7001953125,
+      "change_formatted": "-56.70",
+      "change_percent": -1.5182400747026101,
+      "change_percent_formatted": "-1.52%",
       "trend": "down",
       "date": "2026-12-18"
     },
     {
       "symbol": "CL=F",
       "label": "原油 (WTI先物)",
-      "current_price": 81.05000305175781,
-      "price_formatted": "81.05",
-      "change": -0.45999908447265625,
-      "change_formatted": "-0.46",
-      "change_percent": -0.5643467947698542,
-      "change_percent_formatted": "-0.56%",
+      "current_price": 81.25,
+      "price_formatted": "81.25",
+      "change": -0.26000213623046875,
+      "change_formatted": "-0.26",
+      "change_percent": -0.3189818788078526,
+      "change_percent_formatted": "-0.32%",
       "trend": "down",
       "date": "2026-12-18"
     }
