@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T22:26:15.777217",
+  "generated_at": "2026-12-22T05:58:49.263625",
   "indices": [
     {
       "symbol": "^N225",
       "label": "日経平均株価",
-      "current_price": 60482.3515625,
-      "price_formatted": "60,482.35",
-      "change": 716.390625,
-      "change_formatted": "+716.39",
-      "change_percent": 1.1986599291010522,
-      "change_percent_formatted": "+1.20%",
-      "trend": "up",
-      "date": "2026-12-18"
+      "current_price": 61084.25,
+      "price_formatted": "61,084.25",
+      "change": -354.51171875,
+      "change_formatted": "-354.51",
+      "change_percent": -0.5770163799408239,
+      "change_percent_formatted": "-0.58%",
+      "trend": "down",
+      "date": "2026-12-22"
     },
     {
       "symbol": "^DJI",
@@ -64,50 +64,50 @@
     {
       "symbol": "USDJPY=X",
       "label": "ドル円相場",
-      "current_price": 161.5780029296875,
-      "price_formatted": "161.58",
-      "change": 0.082000732421875,
-      "change_formatted": "+0.08",
-      "change_percent": 0.050775704231806294,
-      "change_percent_formatted": "+0.05%",
-      "trend": "up",
-      "date": "2026-12-21"
+      "current_price": 161.52999877929688,
+      "price_formatted": "161.53",
+      "change": -0.1609954833984375,
+      "change_formatted": "-0.16",
+      "change_percent": -0.09956985182296063,
+      "change_percent_formatted": "-0.10%",
+      "trend": "down",
+      "date": "2026-12-22"
     },
     {
       "symbol": "BTC-USD",
       "label": "ビットコイン (USD)",
-      "current_price": 44944.8515625,
-      "price_formatted": "44,945",
-      "change": -1461.4765625,
-      "change_formatted": "-1,461",
-      "change_percent": -3.1493044624504,
-      "change_percent_formatted": "-3.15%",
+      "current_price": 44720.30859375,
+      "price_formatted": "44,720",
+      "change": -1686.01953125,
+      "change_formatted": "-1,686",
+      "change_percent": -3.6331672842301614,
+      "change_percent_formatted": "-3.63%",
       "trend": "down",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     {
       "symbol": "GC=F",
       "label": "金 (先物)",
-      "current_price": 3634.60009765625,
-      "price_formatted": "3,634.60",
-      "change": -43.2998046875,
-      "change_formatted": "-43.30",
-      "change_percent": -1.1772969857039095,
-      "change_percent_formatted": "-1.18%",
+      "current_price": 3620.5,
+      "price_formatted": "3,620.50",
+      "change": -15.39990234375,
+      "change_formatted": "-15.40",
+      "change_percent": -0.4235513286221938,
+      "change_percent_formatted": "-0.42%",
       "trend": "down",
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     {
       "symbol": "CL=F",
       "label": "原油 (WTI先物)",
-      "current_price": 81.80999755859375,
-      "price_formatted": "81.81",
-      "change": 0.55999755859375,
-      "change_formatted": "+0.56",
-      "change_percent": 0.6892277644230769,
-      "change_percent_formatted": "+0.69%",
-      "trend": "up",
-      "date": "2026-12-21"
+      "current_price": 81.3499984741211,
+      "price_formatted": "81.35",
+      "change": -0.5900039672851562,
+      "change_formatted": "-0.59",
+      "change_percent": -0.7200438732071762,
+      "change_percent_formatted": "-0.72%",
+      "trend": "down",
+      "date": "2026-12-22"
     }
   ]
 }
