@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T00:58:41.222599",
+  "generated_at": "2026-12-26T09:32:33.294966",
   "indices": [
     {
       "symbol": "^N225",
       "label": "日経平均株価",
-      "current_price": 60615.390625,
-      "price_formatted": "60,615.39",
-      "change": 418.76171875,
-      "change_formatted": "+418.76",
-      "change_percent": 0.6956564285388438,
-      "change_percent_formatted": "+0.70%",
-      "trend": "up",
-      "date": "2026-12-24"
+      "current_price": 60245.0390625,
+      "price_formatted": "60,245.04",
+      "change": -370.3515625,
+      "change_formatted": "-370.35",
+      "change_percent": -0.6109860196912655,
+      "change_percent_formatted": "-0.61%",
+      "trend": "down",
+      "date": "2026-12-25"
     },
     {
       "symbol": "^DJI",
@@ -76,13 +76,13 @@
     {
       "symbol": "BTC-USD",
       "label": "ビットコイン (USD)",
-      "current_price": 49880.91015625,
-      "price_formatted": "49,881",
-      "change": 693.4140625,
-      "change_formatted": "+693",
-      "change_percent": 1.4097364524886,
-      "change_percent_formatted": "+1.41%",
-      "trend": "up",
+      "current_price": 49114.640625,
+      "price_formatted": "49,115",
+      "change": -741.48828125,
+      "change_formatted": "-741",
+      "change_percent": -1.4872560255215612,
+      "change_percent_formatted": "-1.49%",
+      "trend": "down",
       "date": "2026-12-26"
     },
     {
