@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:30:18.742393",
+  "generated_at": "2026-12-26T00:58:41.222599",
   "indices": [
     {
       "symbol": "^N225",
@@ -64,26 +64,26 @@
     {
       "symbol": "USDJPY=X",
       "label": "ドル円相場",
-      "current_price": 161.8000030517578,
-      "price_formatted": "161.80",
-      "change": -0.009002685546875,
-      "change_formatted": "-0.01",
-      "change_percent": -0.005563772860387493,
-      "change_percent_formatted": "-0.01%",
-      "trend": "down",
-      "date": "2026-12-25"
+      "current_price": 161.8090057373047,
+      "price_formatted": "161.81",
+      "change": 0.20001220703125,
+      "change_formatted": "+0.20",
+      "change_percent": 0.12376304230481003,
+      "change_percent_formatted": "+0.12%",
+      "trend": "up",
+      "date": "2026-12-24"
     },
     {
       "symbol": "BTC-USD",
       "label": "ビットコイン (USD)",
-      "current_price": 49458.76953125,
-      "price_formatted": "49,459",
-      "change": 271.2734375,
-      "change_formatted": "+271",
-      "change_percent": 0.5515089383345726,
-      "change_percent_formatted": "+0.55%",
+      "current_price": 49880.91015625,
+      "price_formatted": "49,881",
+      "change": 693.4140625,
+      "change_formatted": "+693",
+      "change_percent": 1.4097364524886,
+      "change_percent_formatted": "+1.41%",
       "trend": "up",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     {
       "symbol": "GC=F",
