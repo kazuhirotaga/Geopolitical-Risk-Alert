@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:55:07.477477",
+  "generated_at": "2026-12-27T12:51:35.074737",
   "indices": [
     {
       "symbol": "^N225",
@@ -76,36 +76,36 @@
     {
       "symbol": "BTC-USD",
       "label": "ビットコイン (USD)",
-      "current_price": 49158.48828125,
-      "price_formatted": "49,158",
-      "change": -697.640625,
-      "change_formatted": "-698",
-      "change_percent": -1.399307648437469,
-      "change_percent_formatted": "-1.40%",
-      "trend": "down",
+      "current_price": 49819.66015625,
+      "price_formatted": "49,820",
+      "change": 522.015625,
+      "change_formatted": "+522",
+      "change_percent": 1.0589058158125424,
+      "change_percent_formatted": "+1.06%",
+      "trend": "up",
       "date": "2026-12-27"
     },
     {
       "symbol": "GC=F",
       "label": "金 (先物)",
-      "current_price": 3646.699951171875,
-      "price_formatted": "3,646.70",
-      "change": 28.099853515625,
-      "change_formatted": "+28.10",
-      "change_percent": 0.776539345528265,
-      "change_percent_formatted": "+0.78%",
+      "current_price": 3651.5,
+      "price_formatted": "3,651.50",
+      "change": 32.89990234375,
+      "change_formatted": "+32.90",
+      "change_percent": 0.9091886767222249,
+      "change_percent_formatted": "+0.91%",
       "trend": "up",
       "date": "2026-12-24"
     },
     {
       "symbol": "CL=F",
       "label": "原油 (WTI先物)",
-      "current_price": 80.93000030517578,
-      "price_formatted": "80.93",
-      "change": -0.3600006103515625,
-      "change_formatted": "-0.36",
-      "change_percent": -0.4428596460783139,
-      "change_percent_formatted": "-0.44%",
+      "current_price": 80.62999725341797,
+      "price_formatted": "80.63",
+      "change": -0.660003662109375,
+      "change_formatted": "-0.66",
+      "change_percent": -0.8119124796113841,
+      "change_percent_formatted": "-0.81%",
       "trend": "down",
       "date": "2026-12-24"
     }
