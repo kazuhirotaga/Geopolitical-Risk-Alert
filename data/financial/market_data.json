@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:35:46.582919",
+  "generated_at": "2026-12-31T14:04:32.903699",
   "indices": [
     {
       "symbol": "^N225",
@@ -40,48 +40,48 @@
     {
       "symbol": "^VIX",
       "label": "VIX指数 (恐怖指数)",
-      "current_price": 16.81999969482422,
-      "price_formatted": "16.82",
-      "change": 1.2699995040893555,
-      "change_formatted": "+1.27",
-      "change_percent": 8.167199283033177,
-      "change_percent_formatted": "+8.17%",
+      "current_price": 17.75,
+      "price_formatted": "17.75",
+      "change": 0.9300003051757812,
+      "change_formatted": "+0.93",
+      "change_percent": 5.52913390041236,
+      "change_percent_formatted": "+5.53%",
       "trend": "up",
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "symbol": "^TNX",
       "label": "米10年国債利回り",
-      "current_price": 5.056000232696533,
-      "price_formatted": "5.06",
-      "change": -0.007999897003173828,
-      "change_formatted": "-0.01",
-      "change_percent": -0.15797584514770183,
-      "change_percent_formatted": "-0.16%",
-      "trend": "down",
-      "date": "2026-12-30"
+      "current_price": 5.140000343322754,
+      "price_formatted": "5.14",
+      "change": 0.0840001106262207,
+      "change_formatted": "+0.08",
+      "change_percent": 1.661394516618142,
+      "change_percent_formatted": "+1.66%",
+      "trend": "up",
+      "date": "2026-12-31"
     },
     {
       "symbol": "USDJPY=X",
       "label": "ドル円相場",
-      "current_price": 162.42999267578125,
-      "price_formatted": "162.43",
-      "change": -0.305999755859375,
-      "change_formatted": "-0.31",
-      "change_percent": -0.18803446692219253,
-      "change_percent_formatted": "-0.19%",
+      "current_price": 162.6649932861328,
+      "price_formatted": "162.66",
+      "change": -0.0709991455078125,
+      "change_formatted": "-0.07",
+      "change_percent": -0.043628421990074884,
+      "change_percent_formatted": "-0.04%",
       "trend": "down",
       "date": "2026-12-31"
     },
     {
       "symbol": "BTC-USD",
       "label": "ビットコイン (USD)",
-      "current_price": 51197.26171875,
-      "price_formatted": "51,197",
-      "change": 3164.18359375,
-      "change_formatted": "+3,164",
-      "change_percent": 6.587509518993584,
-      "change_percent_formatted": "+6.59%",
+      "current_price": 50845.26171875,
+      "price_formatted": "50,845",
+      "change": 907.05859375,
+      "change_formatted": "+907",
+      "change_percent": 1.816362097529916,
+      "change_percent_formatted": "+1.82%",
       "trend": "up",
       "date": "2026-12-31"
     }
