@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T23:20:13.877239",
+  "generated_at": "2026-12-31T05:35:46.582919",
   "indices": [
     {
       "symbol": "^N225",
       "label": "日経平均株価",
-      "current_price": 60755.80859375,
-      "price_formatted": "60,755.81",
-      "change": 808.5390625,
-      "change_formatted": "+808.54",
-      "change_percent": 1.3487504415501619,
-      "change_percent_formatted": "+1.35%",
+      "current_price": 61060.4609375,
+      "price_formatted": "61,060.46",
+      "change": 304.65234375,
+      "change_formatted": "+304.65",
+      "change_percent": 0.5014373947141242,
+      "change_percent_formatted": "+0.50%",
       "trend": "up",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     {
       "symbol": "^DJI",
@@ -64,26 +64,26 @@
     {
       "symbol": "USDJPY=X",
       "label": "ドル円相場",
-      "current_price": 162.39700317382812,
-      "price_formatted": "162.40",
-      "change": -0.1859893798828125,
-      "change_formatted": "-0.19",
-      "change_percent": -0.11439657799469341,
-      "change_percent_formatted": "-0.11%",
+      "current_price": 162.42999267578125,
+      "price_formatted": "162.43",
+      "change": -0.305999755859375,
+      "change_formatted": "-0.31",
+      "change_percent": -0.18803446692219253,
+      "change_percent_formatted": "-0.19%",
       "trend": "down",
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "symbol": "BTC-USD",
       "label": "ビットコイン (USD)",
-      "current_price": 49757.7890625,
-      "price_formatted": "49,758",
-      "change": 1724.7109375,
-      "change_formatted": "+1,725",
-      "change_percent": 3.5906733543323175,
-      "change_percent_formatted": "+3.59%",
+      "current_price": 51197.26171875,
+      "price_formatted": "51,197",
+      "change": 3164.18359375,
+      "change_formatted": "+3,164",
+      "change_percent": 6.587509518993584,
+      "change_percent_formatted": "+6.59%",
       "trend": "up",
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     }
   ]
 }
